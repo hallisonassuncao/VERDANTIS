@@ -1,0 +1,7 @@
+{% extends "base.html" %}
+{% block title %}{{ titulo }} | VERDANTIS{% endblock %}
+{% block page_title %}{{ titulo }}{% endblock %}
+{% block content %}
+<div class="form-layout"><section class="panel form-panel"><div class="panel-head"><div><h3>Informações do registro</h3><p>Preencha os campos abaixo para continuar.</p></div></div>
+<form method="post">{% csrf_token %}{{ form.non_field_errors }}{% for field in form %}<div class="field"><label>{{ field.label }}</label>{{ field }}{% if field.help_text %}<small>{{ field.help_text }}</small>{% endif %}{% for error in field.errors %}<small class="error">{{ error }}</small>{% endfor %}</div>{% endfor %}<div class="form-actions"><a class="btn outline" href="{% url 'lista' voltar %}">Cancelar</a><button class="btn primary">Salvar registro</button></div></form></section></div>
+{% endblock %}

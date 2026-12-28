@@ -1,0 +1,3 @@
+{% extends "base.html" %}
+{% block page_title %}Excluir registro{% endblock %}
+{% block content %}<section class="panel confirm"><h3>Confirmar exclusão</h3><p>Tem certeza de que deseja excluir <b>{{ obj }}</b>? Esta ação não poderá ser desfeita.</p><form method="post">{% csrf_token %}<a class="btn outline" href="{% url 'lista' model_name %}">Cancelar</a> <button class="btn danger">Excluir definitivamente</button></form></section>{% endblock %}

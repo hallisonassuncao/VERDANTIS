@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block title %}{{ titulo }} | VERDANTIS{% endblock %}
+{% block page_title %}{{ titulo }}{% endblock %}
+{% block content %}
+<div class="section-head"><div><h3>Gerenciamento</h3><p>Consulte e gerencie os registros da plataforma.</p></div>{% if model_name != 'coletas' %}<a class="btn primary" href="{% url 'criar' model_name %}">＋ Novo cadastro</a>{% endif %}</div>
+<section class="panel"><div class="table-wrap"><table><thead><tr>{% for field in fields %}<th>{{ field|upper }}</th>{% endfor %}<th>AÇÕES</th></tr></thead><tbody>
+{% for obj in objetos %}<tr>{% for field in fields %}<td>{% if field == 'status' %}<span class="pill {{ obj.status }}">{{ obj.get_status_display }}</span>{% elif field == 'prioridade' %}{{ obj.get_prioridade_display }}{% elif field == 'reciclavel' or field == 'ativa' %}{% if obj.reciclavel or obj.ativa %}Sim{% else %}Não{% endif %}{% else %}{{ obj|default_if_none:"—" }}{% endif %}</td>{% endfor %}<td class="actions">
+{% if model_name == 'solicitacoes' and obj.status != 'concluida' and obj.status != 'cancelada' %}<a href="{% url 'programar_coleta' obj.pk %}">Programar</a>{% endif %}
+{% if model_name == 'coletas' and not obj.concluida_em %}<form method="post" action="{% url 'concluir_coleta' obj.pk %}">{% csrf_token %}<button class="link-button">Concluir</button></form>{% endif %}
+{% if model_name != 'coletas' %}<a href="{% url 'editar' model_name obj.pk %}">Editar</a><a class="danger-link" href="{% url 'excluir' model_name obj.pk %}">Excluir</a>{% endif %}
+</td></tr>{% empty %}<tr><td colspan="8" class="empty">Nenhum registro encontrado. Comece adicionando um novo cadastro.</td></tr>{% endfor %}
+</tbody></table></div></section>
+{% endblock %}

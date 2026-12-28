@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block title %}Visão geral | VERDANTIS{% endblock %}
+{% block page_title %}Visão geral{% endblock %}
+{% block content %}
+<section class="welcome"><div><span class="eyebrow light">CENTRAL DE OPERAÇÕES</span><h1>Olá, {{ user.first_name|default:user.username }}.</h1><p>Acompanhe os indicadores e mantenha a operação em movimento.</p></div><div class="welcome-icon">♻</div></section>
+<div class="section-head"><div><h3>Resumo operacional</h3><p>Indicadores atualizados com os registros do sistema.</p></div><a class="btn outline" href="{% url 'relatorio_csv' %}">⇩ Exportar dados</a></div>
+<div class="stats">
+<div class="stat-card"><span class="stat-icon mint">⌂</span><span class="stat-label">Unidades ativas</span><strong>{{ total_unidades }}</strong><small>Unidades cadastradas</small></div>
+<div class="stat-card"><span class="stat-icon blue">☷</span><span class="stat-label">Solicitações</span><strong>{{ total_solicitacoes }}</strong><small>Total registrado</small></div>
+<div class="stat-card"><span class="stat-icon amber">◷</span><span class="stat-label">Em andamento</span><strong>{{ pendentes }}</strong><small>Aguardando atendimento</small></div>
+<div class="stat-card"><span class="stat-icon green">✓</span><span class="stat-label">Concluídas</span><strong>{{ concluidas }}</strong><small>Solicitações finalizadas</small></div>
+</div>
+<div class="dashboard-grid"><section class="panel"><div class="panel-head"><div><h3>Solicitações recentes</h3><p>Últimas movimentações registradas</p></div><a href="{% url 'lista' 'solicitacoes' %}">Ver todas →</a></div>
+<div class="table-wrap"><table><thead><tr><th>CÓDIGO</th><th>UNIDADE</th><th>CATEGORIA</th><th>STATUS</th></tr></thead><tbody>{% for s in recentes %}<tr><td>#{{ s.id }}</td><td>{{ s.unidade.nome }}</td><td>{{ s.categoria.nome }}</td><td><span class="pill {{ s.status }}">{{ s.get_status_display }}</span></td></tr>{% empty %}<tr><td colspan="4" class="empty">Nenhuma solicitação cadastrada.</td></tr>{% endfor %}</tbody></table></div></section>
+<section class="panel impact"><span class="eyebrow">IMPACTO REGISTRADO</span><div class="impact-icon">♻</div><h3>{{ peso_total|floatformat:2 }} kg</h3><p>Peso total registrado nas coletas</p><div class="impact-line"></div><small>Os indicadores refletem os dados cadastrados na plataforma.</small></section></div>
+<div class="quick-actions"><a href="{% url 'criar' 'solicitacoes' %}">＋ Nova solicitação</a><a href="{% url 'criar' 'unidades' %}">＋ Cadastrar unidade</a><a href="{% url 'lista' 'coletas' %}">↗ Acompanhar coletas</a></div>
+{% endblock %}
