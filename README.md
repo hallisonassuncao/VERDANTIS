@@ -61,7 +61,7 @@ Cadastro e gerenciamento das unidades geradoras.
 Gerenciamento dos locais destinados à coleta seletiva.
 
 <p align="center">
-  <img width="1906" height="884" alt="05" src="https://github.com/user-attachments/assets/8736524b-126e-4983-886f-e38a8e68f73c" />
+  <img width="1906" height="870" alt="05" src="https://github.com/user-attachments/assets/6887be45-ce6e-465f-880e-fce6b3eb0c00" />
 
 </p>
 
