@@ -25,9 +25,8 @@ A solução permite organizar unidades geradoras, pontos de coleta, equipes, ve�
 
 Com uma interface intuitiva e recursos de gerenciamento integrados, o sistema busca contribuir para operações mais eficientes e práticas sustentáveis.
 
-### 📸 Capturas de Tela
+## 📸 Capturas de Tela
 
-Conheça as principais interfaces da plataforma VERDANTIS.
 
 ### 🔐 Tela de Login
 
