@@ -34,7 +34,8 @@ Conheça as principais interfaces da plataforma VERDANTIS.
 Interface de autenticação para acesso seguro à plataforma.
 
 <p align="center">
-  <img src="./login.webp" width="100%" alt="Tela de login do VERDANTIS">
+  <img width="1909" height="872" alt="login" src="https://github.com/user-attachments/assets/ad3e37fa-35c2-4a07-a5dd-a099ae5eef59" />
+
 </p>
 
 ### 📊 Dashboard
