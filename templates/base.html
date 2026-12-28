@@ -1,4 +1,5 @@
 {% load static %}
+<<<<<<< HEAD
 <!doctype html>
 <html lang="pt-br">
 <head>
@@ -37,3 +38,523 @@
 </div>
 </main>
 </body></html>
+=======
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>{% block title %}VERDANTIS{% endblock %}</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+    <link rel="stylesheet" href="{% static 'css/app.css' %}">
+
+    <style>
+        /* Menu do usuário */
+        .user-dropdown {
+            position: relative;
+        }
+
+        .user-dropdown-menu[hidden] {
+            display: none !important;
+        }
+
+        .user-dropdown-menu {
+            position: absolute;
+            top: 55px;
+            right: 0;
+            width: 240px;
+            background: #ffffff;
+            border: 1px solid #dce8e2;
+            border-radius: 12px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.12);
+            padding: 10px;
+            z-index: 1000;
+        }
+
+        .user-dropdown-header {
+            padding: 12px;
+            border-bottom: 1px solid #edf2ef;
+            margin-bottom: 8px;
+        }
+
+        .user-dropdown-header strong,
+        .user-dropdown-header small {
+            display: block;
+        }
+
+        .user-dropdown-header small {
+            color: #82988f;
+            margin-top: 4px;
+        }
+
+        .user-dropdown-menu form {
+            margin: 0;
+        }
+
+        .dropdown-logout {
+            width: 100%;
+            padding: 12px;
+            background: transparent;
+            border: none;
+            border-radius: 8px;
+            text-align: left;
+            color: #b42318;
+            font-family: inherit;
+            font-size: 14px;
+            font-weight: 700;
+            cursor: pointer;
+        }
+
+        .dropdown-logout:hover {
+            background: #fff0f0;
+        }
+
+        /* Botão circular H */
+        .top-user .top-logout-button {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 44px;
+            height: 44px;
+            padding: 0;
+            border: none;
+            border-radius: 50%;
+            background: #d9f0e5;
+            color: #176b4d;
+            font-family: inherit;
+            font-size: 15px;
+            font-weight: 700;
+            cursor: pointer;
+        }
+
+        .top-user .top-logout-button:hover {
+            background: #bce4d0;
+        }
+
+        /* Modal de confirmação */
+        .modal-logout[hidden] {
+            display: none !important;
+        }
+
+        .modal-logout {
+            position: fixed;
+            inset: 0;
+            z-index: 9999;
+            background: rgba(0, 0, 0, 0.55);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .modal-logout-box {
+            width: 100%;
+            max-width: 420px;
+            padding: 32px;
+            box-sizing: border-box;
+            background: #ffffff;
+            border-radius: 18px;
+            text-align: center;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+        }
+
+        .modal-logout-icon {
+            width: 56px;
+            height: 56px;
+            margin: 0 auto 18px;
+            border-radius: 50%;
+            background: #d9f0e5;
+            color: #176b4d;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 25px;
+            font-weight: 800;
+        }
+
+        .modal-logout-box h2 {
+            margin: 0 0 12px;
+            color: #173d30;
+        }
+
+        .modal-logout-box p {
+            color: #64748b;
+            line-height: 1.6;
+        }
+
+        .modal-logout-actions {
+            display: flex;
+            gap: 12px;
+            margin-top: 25px;
+        }
+
+        .modal-cancelar,
+        .modal-confirmar {
+            flex: 1;
+            padding: 12px;
+            border-radius: 9px;
+            cursor: pointer;
+            font-family: inherit;
+            font-weight: 700;
+        }
+
+        .modal-cancelar {
+            background: #f1f5f9;
+            border: 1px solid #cbd5e1;
+            color: #334155;
+        }
+
+        .modal-confirmar {
+            background: #176b4d;
+            border: none;
+            color: #ffffff;
+        }
+
+        .modal-confirmar:hover {
+            background: #12543c;
+        }
+
+        .top-logout-button:focus-visible,
+        .dropdown-logout:focus-visible,
+        .modal-cancelar:focus-visible,
+        .modal-confirmar:focus-visible {
+            outline: 3px solid #176b4d;
+            outline-offset: 3px;
+        }
+    </style>
+</head>
+
+<body>
+
+{% if user.is_authenticated %}
+
+<!-- MENU LATERAL -->
+<aside class="sidebar">
+
+    <a class="brand" href="{% url 'dashboard' %}">
+        <span class="brand-mark">V</span>
+        <span>
+            VERDANTIS
+            <small>GESTÃO AMBIENTAL</small>
+        </span>
+    </a>
+
+    <div class="nav-label">MENU PRINCIPAL</div>
+
+    <a class="nav-link" href="{% url 'dashboard' %}">
+        ▦ <span>Visão geral</span>
+    </a>
+
+    <div class="nav-label">OPERAÇÃO</div>
+
+    <a class="nav-link" href="{% url 'lista' 'unidades' %}">
+        ⌂ <span>Unidades</span>
+    </a>
+
+    <a class="nav-link" href="{% url 'lista' 'pontos' %}">
+        ⌖ <span>Pontos de coleta</span>
+    </a>
+
+    <a class="nav-link" href="{% url 'lista' 'categorias' %}">
+        ♻ <span>Resíduos</span>
+    </a>
+
+    <a class="nav-link" href="{% url 'lista' 'solicitacoes' %}">
+        ☷ <span>Solicitações</span>
+    </a>
+
+    <a class="nav-link" href="{% url 'lista' 'coletas' %}">
+        ↗ <span>Coletas</span>
+    </a>
+
+    <div class="nav-label">RECURSOS</div>
+
+    <a class="nav-link" href="{% url 'lista' 'equipes' %}">
+        ♙ <span>Equipes</span>
+    </a>
+
+    <a class="nav-link" href="{% url 'lista' 'veiculos' %}">
+        ▰ <span>Veículos</span>
+    </a>
+
+    <a class="nav-link" href="{% url 'relatorio_csv' %}">
+        ⇩ <span>Exportar relatório</span>
+    </a>
+
+    <a
+        class="nav-link"
+        href="/api/docs/"
+        target="_blank"
+        rel="noopener noreferrer"
+    >
+        ⌘ <span>Documentação API</span>
+    </a>
+
+    <!-- USUÁRIO NO MENU LATERAL -->
+    <div class="sidebar-bottom">
+
+        <div class="user-mini">
+            <div class="avatar">
+                {{ user.username|first|upper }}
+            </div>
+
+            <div>
+                <b>{{ user.username }}</b>
+                <small>Usuário do sistema</small>
+            </div>
+        </div>
+
+    </div>
+
+</aside>
+
+{% endif %}
+
+<!-- CONTEÚDO PRINCIPAL -->
+<main class="{% if user.is_authenticated %}main{% else %}auth-main{% endif %}">
+
+    {% if user.is_authenticated %}
+
+    <header class="topbar">
+
+        <div>
+            <span class="eyebrow">PLATAFORMA DE GESTÃO</span>
+            <h2>{% block page_title %}Painel{% endblock %}</h2>
+        </div>
+
+        <div class="top-user">
+
+            <span class="status-dot"></span>
+            <span>Sistema online</span>
+
+            <!-- MENU DO USUÁRIO -->
+            <div class="user-dropdown">
+
+                <button
+                    type="button"
+                    class="top-logout-button"
+                    id="userMenuButton"
+                    aria-label="Abrir menu do usuário"
+                    aria-expanded="false"
+                    aria-controls="userMenu"
+                >
+                    {{ user.username|first|upper }}
+                </button>
+
+                <div
+                    class="user-dropdown-menu"
+                    id="userMenu"
+                    hidden
+                >
+
+                    <div class="user-dropdown-header">
+                        <strong>{{ user.username }}</strong>
+                        <small>Usuário do sistema</small>
+                    </div>
+
+                    <form
+                        method="post"
+                        action="{% url 'logout' %}"
+                        class="js-logout-form"
+                    >
+                        {% csrf_token %}
+
+                        <button
+                            type="submit"
+                            class="dropdown-logout"
+                        >
+                            ↪ Sair da plataforma
+                        </button>
+                    </form>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </header>
+
+    {% endif %}
+
+    <!-- CONTEÚDO DAS PÁGINAS -->
+    <div class="content">
+
+        {% if messages %}
+            {% for message in messages %}
+                <div class="alert">{{ message }}</div>
+            {% endfor %}
+        {% endif %}
+
+        {% block content %}{% endblock %}
+
+    </div>
+
+</main>
+
+{% if user.is_authenticated %}
+
+<!-- MODAL DE CONFIRMAÇÃO -->
+<div id="modalLogout" class="modal-logout" hidden>
+
+    <div
+        class="modal-logout-box"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="modalLogoutTitulo"
+        aria-describedby="modalLogoutDescricao"
+    >
+
+        <div class="modal-logout-icon">V</div>
+
+        <h2 id="modalLogoutTitulo">
+            Sair do VERDANTIS?
+        </h2>
+
+        <p id="modalLogoutDescricao">
+            Deseja realmente encerrar sua sessão
+            na plataforma VERDANTIS?
+        </p>
+
+        <div class="modal-logout-actions">
+
+            <button
+                type="button"
+                class="modal-cancelar"
+                id="cancelarLogout"
+            >
+                Cancelar
+            </button>
+
+            <button
+                type="button"
+                class="modal-confirmar"
+                id="confirmarLogout"
+            >
+                Sim, sair
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script>
+(function () {
+    const userMenuButton = document.getElementById("userMenuButton");
+    const userMenu = document.getElementById("userMenu");
+
+    const modal = document.getElementById("modalLogout");
+    const cancelar = document.getElementById("cancelarLogout");
+    const confirmar = document.getElementById("confirmarLogout");
+
+    const formularios = document.querySelectorAll(".js-logout-form");
+
+    let formularioAtivo = null;
+    let botaoAnterior = null;
+
+    // Abrir ou fechar o menu H
+    userMenuButton.addEventListener("click", function () {
+        const aberto = !userMenu.hidden;
+
+        userMenu.hidden = aberto;
+
+        userMenuButton.setAttribute(
+            "aria-expanded",
+            String(!aberto)
+        );
+    });
+
+    // Fechar menu ao clicar fora
+    document.addEventListener("click", function (event) {
+        if (!event.target.closest(".user-dropdown")) {
+            userMenu.hidden = true;
+            userMenuButton.setAttribute("aria-expanded", "false");
+        }
+    });
+
+    // Abrir confirmação ao solicitar logout
+    formularios.forEach(function (formulario) {
+        formulario.addEventListener("submit", function (event) {
+            event.preventDefault();
+
+            formularioAtivo = formulario;
+            botaoAnterior = document.activeElement;
+
+            userMenu.hidden = true;
+            userMenuButton.setAttribute("aria-expanded", "false");
+
+            modal.hidden = false;
+            cancelar.focus();
+        });
+    });
+
+    function fecharModal() {
+        modal.hidden = true;
+        formularioAtivo = null;
+
+        if (botaoAnterior) {
+            userMenu.hidden = false;
+            userMenuButton.setAttribute("aria-expanded", "true");
+            botaoAnterior.focus();
+        }
+    }
+
+    cancelar.addEventListener("click", fecharModal);
+
+    confirmar.addEventListener("click", function () {
+        if (formularioAtivo) {
+            HTMLFormElement.prototype.submit.call(formularioAtivo);
+        }
+    });
+
+    // Tecla Esc e navegação por teclado
+    document.addEventListener("keydown", function (event) {
+        if (event.key === "Escape") {
+            if (!modal.hidden) {
+                fecharModal();
+            } else if (!userMenu.hidden) {
+                userMenu.hidden = true;
+                userMenuButton.setAttribute("aria-expanded", "false");
+                userMenuButton.focus();
+            }
+        }
+
+        if (event.key === "Tab" && !modal.hidden) {
+            const botoes = [cancelar, confirmar];
+            const indice = botoes.indexOf(document.activeElement);
+
+            if (event.shiftKey && indice === 0) {
+                event.preventDefault();
+                confirmar.focus();
+            } else if (!event.shiftKey && indice === 1) {
+                event.preventDefault();
+                cancelar.focus();
+            }
+        }
+    });
+
+    // Fechar modal clicando fora
+    modal.addEventListener("click", function (event) {
+        if (event.target === modal) {
+            fecharModal();
+        }
+    });
+})();
+</script>
+
+{% endif %}
+
+</body>
+</html>
+>>>>>>> c96e5fc (implementado menu de perfil e confirmação de saída)
