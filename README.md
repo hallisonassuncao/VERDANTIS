@@ -43,7 +43,8 @@ Interface de autenticação para acesso seguro à plataforma.
 Painel principal com indicadores operacionais e acompanhamento ambiental.
 
 <p align="center">
-  <img src="./02.webp" width="100%" alt="Dashboard principal do VERDANTIS">
+ <img width="1918" height="872" alt="03" src="https://github.com/user-attachments/assets/bd9a1e01-08b5-4c97-9074-304721a5dee7" />
+
 </p>
 
 ### 🌱 Indicadores Ambientais
@@ -59,7 +60,8 @@ Visualização dos dados e resultados relacionados à gestão de resíduos.
 Cadastro e gerenciamento das unidades geradoras.
 
 <p align="center">
-  <img src="./04.webp" width="100%" alt="Gestão de unidades">
+  <img width="1921" height="860" alt="04" src="https://github.com/user-attachments/assets/4e2988e6-fe52-4c49-84a6-397289e137e4" />
+
 </p>
 
 ### 📍 Pontos de Coleta
@@ -67,7 +69,8 @@ Cadastro e gerenciamento das unidades geradoras.
 Gerenciamento dos locais destinados à coleta seletiva.
 
 <p align="center">
-  <img src="./05.webp" width="100%" alt="Pontos de coleta">
+  <img width="1906" height="884" alt="05" src="https://github.com/user-attachments/assets/8736524b-126e-4983-886f-e38a8e68f73c" />
+
 </p>
 
 ### 📋 Solicitações
@@ -75,7 +78,8 @@ Gerenciamento dos locais destinados à coleta seletiva.
 Acompanhamento das solicitações de coleta, prioridades e status.
 
 <p align="center">
-  <img src="./06.webp" width="100%" alt="Solicitações">
+  <img width="1917" height="879" alt="06" src="https://github.com/user-attachments/assets/336ba7a0-c833-406e-b756-0dc88deaeea3" />
+
 </p>
 
 ### 👥 Equipes
@@ -83,7 +87,8 @@ Acompanhamento das solicitações de coleta, prioridades e status.
 Gerenciamento das equipes responsáveis pelas operações.
 
 <p align="center">
-  <img src="./07.webp" width="100%" alt="Gestão de equipes">
+  <img width="1911" height="860" alt="07" src="https://github.com/user-attachments/assets/91acb1e7-896f-4f07-ab85-bd5ca2e58ea4" />
+
 </p>
 
 ### 🚛 Veículos
@@ -91,7 +96,8 @@ Gerenciamento das equipes responsáveis pelas operações.
 Controle da frota utilizada nas operações de coleta.
 
 <p align="center">
-  <img src="./08.webp" width="100%" alt="Gestão de veículos">
+<img width="1913" height="879" alt="08" src="https://github.com/user-attachments/assets/00452fe6-a447-4efd-bddb-837f1c543c8c" />
+
 </p>
 
 ---
