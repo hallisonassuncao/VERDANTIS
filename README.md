@@ -31,7 +31,7 @@ Conheça as principais interfaces da plataforma VERDANTIS.
 
 ### 🔐 Tela de Login
 
-Interface de autenticação para acesso seguro à plataforma.
+==> Interface de autenticação para acesso seguro à plataforma.
 
 <p align="center">
   <img width="1909" height="872" alt="login" src="https://github.com/user-attachments/assets/ad3e37fa-35c2-4a07-a5dd-a099ae5eef59" />
@@ -40,7 +40,7 @@ Interface de autenticação para acesso seguro à plataforma.
 
 ### 📊 Dashboard
 
-Painel principal com indicadores operacionais e acompanhamento ambiental.
+==> Painel principal com indicadores operacionais e acompanhamento ambiental.
 
 <p align="center">
 <img width="1918" height="865" alt="03" src="https://github.com/user-attachments/assets/9ace9049-698a-4ccd-b1e9-5d943a55f8d6" />
@@ -49,7 +49,7 @@ Painel principal com indicadores operacionais e acompanhamento ambiental.
 
 ### 🏢 Gestão de Unidades
 
-Cadastro e gerenciamento das unidades geradoras.
+==> Cadastro e gerenciamento das unidades geradoras.
 
 <p align="center">
   <img width="1921" height="860" alt="04" src="https://github.com/user-attachments/assets/4e2988e6-fe52-4c49-84a6-397289e137e4" />
@@ -58,7 +58,7 @@ Cadastro e gerenciamento das unidades geradoras.
 
 ### 📍 Pontos de Coleta
 
-Gerenciamento dos locais destinados à coleta seletiva.
+==> Gerenciamento dos locais destinados à coleta seletiva.
 
 <p align="center">
   <img width="1906" height="870" alt="05" src="https://github.com/user-attachments/assets/6887be45-ce6e-465f-880e-fce6b3eb0c00" />
@@ -67,7 +67,7 @@ Gerenciamento dos locais destinados à coleta seletiva.
 
 ### 📋 Solicitações
 
-Acompanhamento das solicitações de coleta, prioridades e status.
+==> Acompanhamento das solicitações de coleta, prioridades e status.
 
 <p align="center">
   <img width="1917" height="879" alt="06" src="https://github.com/user-attachments/assets/336ba7a0-c833-406e-b756-0dc88deaeea3" />
@@ -76,7 +76,7 @@ Acompanhamento das solicitações de coleta, prioridades e status.
 
 ### 👥 Equipes
 
-Gerenciamento das equipes responsáveis pelas operações.
+==> Gerenciamento das equipes responsáveis pelas operações.
 
 <p align="center">
   <img width="1911" height="860" alt="07" src="https://github.com/user-attachments/assets/91acb1e7-896f-4f07-ab85-bd5ca2e58ea4" />
@@ -85,7 +85,7 @@ Gerenciamento das equipes responsáveis pelas operações.
 
 ### 🚛 Veículos
 
-Controle da frota utilizada nas operações de coleta.
+==> Controle da frota utilizada nas operações de coleta.
 
 <p align="center">
 <img width="1913" height="879" alt="08" src="https://github.com/user-attachments/assets/00452fe6-a447-4efd-bddb-837f1c543c8c" />
