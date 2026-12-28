@@ -43,7 +43,7 @@ Interface de autenticação para acesso seguro à plataforma.
 Painel principal com indicadores operacionais e acompanhamento ambiental.
 
 <p align="center">
- <img width="1918" height="872" alt="03" src="https://github.com/user-attachments/assets/bd9a1e01-08b5-4c97-9074-304721a5dee7" />
+<img width="1918" height="865" alt="03" src="https://github.com/user-attachments/assets/9ace9049-698a-4ccd-b1e9-5d943a55f8d6" />
 
 </p>
 
