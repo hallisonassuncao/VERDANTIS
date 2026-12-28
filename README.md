@@ -47,14 +47,6 @@ Painel principal com indicadores operacionais e acompanhamento ambiental.
 
 </p>
 
-### 🌱 Indicadores Ambientais
-
-Visualização dos dados e resultados relacionados à gestão de resíduos.
-
-<p align="center">
-  <img src="./03.webp" width="100%" alt="Indicadores ambientais do VERDANTIS">
-</p>
-
 ### 🏢 Gestão de Unidades
 
 Cadastro e gerenciamento das unidades geradoras.
