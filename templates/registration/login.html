@@ -1,12 +1,3 @@
-<<<<<<< HEAD
-{% extends "base.html" %}
-{% block title %}Acesso | VERDANTIS{% endblock %}
-{% block content %}
-<div class="login-wrap"><div class="login-card"><div class="login-logo"><span class="brand-mark">V</span></div><span class="eyebrow">BEM-VINDO AO VERDANTIS</span><h1>Gestão consciente.<br><em>Impacto positivo.</em></h1><p class="muted">Entre na plataforma para acompanhar as operações ambientais.</p>
-<form method="post">{% csrf_token %}{{ form.non_field_errors }}<label>Usuário</label>{{ form.username }}<label>Senha</label>{{ form.password }}<button class="btn primary full">Entrar na plataforma</button></form>
-<div class="login-foot">VERDANTIS • GESTÃO AMBIENTAL INTELIGENTE</div></div></div>
-{% endblock %}
-=======
 {% load static %}
 <!DOCTYPE html>
 <html lang="pt-br">
@@ -396,4 +387,3 @@
 
 </body>
 </html>
->>>>>>> c96e5fc (implementado menu de perfil e confirmação de saída)

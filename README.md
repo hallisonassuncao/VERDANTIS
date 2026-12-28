@@ -96,7 +96,7 @@ VERDANTIS/
 ### 1. Clonar o repositório
 
 ```bash
-git clone https://github.com/SEU-USUARIO/VERDANTIS.git
+git clone https://github.com/hallisonassuncao/VERDANTIS.git
 ```
 
 ### 2. Acessar a pasta
@@ -207,11 +207,14 @@ Para implantação em ambiente de produção, recomenda-se:
 
 ---
 
+<h3 align="center">♻️ VERDANTIS</h3>
+
+<p align="center"><strong>Tecnologia a serviço da sustentabilidade.</strong></p>
+
 <p align="center">
-  <strong>VERDANTIS</strong><br/>
-  <em>Tecnologia a serviço da sustentabilidade.</em>
+<small>Copyright © 2026 Hallison Assunção</small>
 </p>
 
 <p align="center">
-  Desenvolvido por Hallison Assunção.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:14532D,45:16834A,100:064E3B&height=115&section=footer" width="100%" alt="Rodapé verde VERDANTIS">
 </p>
