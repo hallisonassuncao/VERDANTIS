@@ -2,18 +2,18 @@
 
 ### Plataforma Inteligente de Gestão de Resíduos e Coleta Seletiva
 
-\<p align="center">
-&#x20; \<strong>Gestão ambiental inteligente, sustentabilidade e eficiência operacional em uma única plataforma.\</strong>
-\</p>
+<p align="center">
+  <strong>Gestão ambiental inteligente, sustentabilidade e eficiência operacional em uma única plataforma.</strong>
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white](https://img.shields.io/badge/Django-092E20?style=flat-square\&logo=django\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white](https://img.shields.io/badge/SQLite-003B57?style=flat-square\&logo=sqlite\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/REST_API-009688?style=flat-square&logo=fastapi&logoColor=white](https://img.shields.io/badge/REST_API-009688?style=flat-square\&logo=fastapi\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black](https://img.shields.io/badge/Swagger-85EA2D?style=flat-square\&logo=swagger\&logoColor=black)" />
-&#x20; \<img src="[https://img.shields.io/badge/Status-Em_Desenvolvimento-2E8B57?style=flat-square](https://img.shields.io/badge/Status-Em_Desenvolvimento-2E8B57?style=flat-square)" />
-\</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" />
+  <img src="https://img.shields.io/badge/REST_API-009688?style=flat-square&logo=fastapi&logoColor=white" />
+  <img src="https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black" />
+  <img src="https://img.shields.io/badge/Status-Em_Desenvolvimento-2E8B57?style=flat-square" />
+</p>
 
 ---
 
@@ -29,69 +29,69 @@ Com uma interface intuitiva e recursos de gerenciamento integrados, o sistema bu
 
 Conheça as principais interfaces da plataforma VERDANTIS.
 
-### 🔐 1. Tela de Login
+### 🔐 Tela de Login
 
-Interface de autenticação para acesso à plataforma, com campos de identificação e senha e identidade visual alinhada à proposta ambiental do sistema.
+Interface de autenticação para acesso seguro à plataforma.
 
-\<p align="center">
-&#x20; \<img src="./login.webp" width="100%" alt="Tela de login do VERDANTIS">
-\</p>
+<p align="center">
+  <img src="./login.webp" width="100%" alt="Tela de login do VERDANTIS">
+</p>
 
-### 📊 2. Dashboard Principal
+### 📊 Dashboard
 
-Painel inicial com visão geral da plataforma, apresentando informações operacionais e recursos de navegação para acesso aos módulos do sistema.
+Painel principal com indicadores operacionais e acompanhamento ambiental.
 
-\<p align="center">
-&#x20; \<img src="./02.webp" width="100%" alt="Dashboard principal do VERDANTIS">
-\</p>
+<p align="center">
+  <img src="./02.webp" width="100%" alt="Dashboard principal do VERDANTIS">
+</p>
 
-### 🌱 3. Indicadores Ambientais
+### 🌱 Indicadores Ambientais
 
-Área de acompanhamento dos indicadores relacionados à gestão de resíduos, permitindo visualizar informações importantes para o monitoramento das operações.
+Visualização dos dados e resultados relacionados à gestão de resíduos.
 
-\<p align="center">
-&#x20; \<img src="./03.webp" width="100%" alt="Indicadores ambientais do VERDANTIS">
-\</p>
+<p align="center">
+  <img src="./03.webp" width="100%" alt="Indicadores ambientais do VERDANTIS">
+</p>
 
-### 🏢 4. Gestão de Unidades
+### 🏢 Gestão de Unidades
 
-Módulo destinado ao cadastro, consulta, edição e gerenciamento das unidades geradoras de resíduos.
+Cadastro e gerenciamento das unidades geradoras.
 
-\<p align="center">
-&#x20; \<img src="./04.webp" width="100%" alt="Gestão de unidades geradoras">
-\</p>
+<p align="center">
+  <img src="./04.webp" width="100%" alt="Gestão de unidades">
+</p>
 
-### 📍 5. Pontos de Coleta
+### 📍 Pontos de Coleta
 
-Interface para gerenciamento dos pontos de coleta seletiva, permitindo organizar os locais de recolhimento e suas respectivas unidades.
+Gerenciamento dos locais destinados à coleta seletiva.
 
-\<p align="center">
-&#x20; \<img src="./05.webp" width="100%" alt="Gerenciamento dos pontos de coleta">
-\</p>
+<p align="center">
+  <img src="./05.webp" width="100%" alt="Pontos de coleta">
+</p>
 
-### 📋 6. Gestão de Solicitações
+### 📋 Solicitações
 
-Módulo para acompanhamento das solicitações de coleta, com informações sobre unidades, categorias de resíduos, prioridades e situações.
+Acompanhamento das solicitações de coleta, prioridades e status.
 
-\<p align="center">
-&#x20; \<img src="./06.webp" width="100%" alt="Gerenciamento de solicitações de coleta">
-\</p>
+<p align="center">
+  <img src="./06.webp" width="100%" alt="Solicitações">
+</p>
 
-### 👥 7. Gestão de Equipes
+### 👥 Equipes
 
-Área destinada ao gerenciamento das equipes operacionais responsáveis pelas atividades de coleta seletiva.
+Gerenciamento das equipes responsáveis pelas operações.
 
-\<p align="center">
-&#x20; \<img src="./07.webp" width="100%" alt="Gerenciamento de equipes operacionais">
-\</p>
+<p align="center">
+  <img src="./07.webp" width="100%" alt="Gestão de equipes">
+</p>
 
-### 🚛 8. Gestão de Veículos
+### 🚛 Veículos
 
-Módulo de gerenciamento da frota utilizada nas operações, permitindo acompanhar os veículos cadastrados e suas respectivas capacidades.
+Controle da frota utilizada nas operações de coleta.
 
-\<p align="center">
-&#x20; \<img src="./08.webp" width="100%" alt="Gerenciamento de veículos da frota">
-\</p>
+<p align="center">
+  <img src="./08.webp" width="100%" alt="Gestão de veículos">
+</p>
 
 ---
 
@@ -115,16 +115,16 @@ Módulo de gerenciamento da frota utilizada nas operações, permitindo acompanh
 
 ## 🛠️ Tecnologias
 
-| Tecnologia            | Aplicação                    |
-| --------------------- | ---------------------------- |
-| Python                | Linguagem principal          |
-| Django                | Framework web                |
-| Django REST Framework | Desenvolvimento da API       |
-| SQLite                | Banco de dados               |
-| Swagger / OpenAPI     | Documentação da API          |
-| HTML5                 | Estrutura das interfaces     |
-| CSS3                  | Estilização e responsividade |
-| JavaScript            | Interatividade               |
+| Tecnologia | Aplicação |
+|---|---|
+| Python | Linguagem principal |
+| Django | Framework web |
+| Django REST Framework | Desenvolvimento da API |
+| SQLite | Banco de dados |
+| Swagger / OpenAPI | Documentação da API |
+| HTML5 | Estrutura das interfaces |
+| CSS3 | Estilização e responsividade |
+| JavaScript | Interatividade |
 
 ## 📂 Estrutura do Projeto
 
@@ -146,7 +146,6 @@ VERDANTIS/
 │   └── admin.py
 │
 ├── templates/
-│
 ├── static/
 │
 ├── login.webp
@@ -231,19 +230,19 @@ python manage.py runserver
 
 Acesse:
 
-- **Sistema:** [http://127.0.0.1:8000/](http://127.0.0.1:8000/)
-- **Administração:** [http://127.0.0.1:8000/admin/](http://127.0.0.1:8000/admin/)
+- **Sistema:** http://127.0.0.1:8000/
+- **Administração:** http://127.0.0.1:8000/admin/
 
 ## 🔌 API REST
 
 O VERDANTIS disponibiliza uma API REST para comunicação e integração com outros sistemas.
 
-| Endpoint       | Descrição             |
-| -------------- | --------------------- |
-| `/api/`        | Rotas da API          |
-| `/api/docs/`   | Documentação Swagger  |
-| `/api/schema/` | Esquema OpenAPI       |
-| `/admin/`      | Painel administrativo |
+| Endpoint | Descrição |
+|---|---|
+| `/api/` | Rotas da API |
+| `/api/docs/` | Documentação Swagger |
+| `/api/schema/` | Esquema OpenAPI |
+| `/admin/` | Painel administrativo |
 
 ## 🎯 Objetivos do Projeto
 
@@ -270,22 +269,32 @@ Para implantação em ambiente de produção, recomenda-se:
 
 ## 👨‍💻 Desenvolvedor
 
-\<p align="center">   \<strong>Hallison Assunção\</strong> \</p>
+<p align="center">
+  <strong>Hallison Assunção</strong>
+</p>
 
-\<p align="center">   Desenvolvedor Full Stack | Python | Django | JavaScript \</p>
+<p align="center">
+  Desenvolvedor Full Stack | Python | Django | JavaScript
+</p>
 
-\<p align="center">   \<a href="[https://github.com/hallisonassuncao](https://github.com/hallisonassuncao)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=flat-square\&logo=github\&logoColor=white)" />   \</a> \</p>
+<p align="center">
+  <a href="https://github.com/hallisonassuncao">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" />
+  </a>
+</p>
 
 ---
 
-\<h3 align="center">♻️ VERDANTIS\</h3>
+<h3 align="center">♻️ VERDANTIS</h3>
 
-\<p align="center">   \<strong>Tecnologia a serviço da sustentabilidade.\</strong> \</p>
+<p align="center">
+  <strong>Tecnologia a serviço da sustentabilidade.</strong>
+</p>
 
-\<p align="center">
-&#x20; \<small>Copyright © 2026 Hallison Assunção\</small>
-\</p>
+<p align="center">
+  <small>Copyright © 2026 Hallison Assunção</small>
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:14532D,45:16834A,100:064E3B&height=115&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:14532D,45:16834A,100:064E3B\&height=115\&section=footer)" width="100%" alt="Rodapé verde VERDANTIS">
-\</p>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:14532D,45:16834A,100:064E3B&height=115&section=footer" width="100%" alt="Rodapé verde VERDANTIS">
+</p>
