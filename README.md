@@ -1,6 +1,6 @@
-# ♻️ VERDANTIS
+<h1 align="center">♻️ VERDANTIS</h1>
 
-### Plataforma Inteligente de Gestão de Resíduos e Coleta Seletiva
+<h3 align="center">Plataforma Inteligente de Gestão de Resíduos e Coleta Seletiva</h3>
 
 <p align="center">
   <strong>Gestão ambiental inteligente, sustentabilidade e eficiência operacional em uma única plataforma.</strong>
